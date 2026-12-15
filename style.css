@@ -3,12 +3,29 @@ h1, h2, h3, li {
     font-family: 'Courier New', Courier, monospace;
 }
 
+#quote{
+    background-color: #16A1E2;
+    color: black;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.title-header {
+    background-color: #16A1E2;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+}
+
 .header {
     text-align: center;
 }
 
+.section-div {
+    break-inside: avoid-column;
+}
+
 h2 {
-    text-decoration: underline;
     padding-top: 40px;
 }
 
@@ -45,6 +62,16 @@ body {
     padding-bottom: 30px;
 }
 
+#victor {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 25%;
+    border-radius: 15%;
+}
+
 .under-construction {
     display: block;
     margin-left: auto;
@@ -55,10 +82,6 @@ body {
 
 .section {
     padding-bottom: 20px;
-}
-
-.main-ul {
-    padding: 0 !important;
 }
 
 .section-2 {
