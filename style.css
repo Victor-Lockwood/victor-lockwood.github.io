@@ -1,6 +1,9 @@
 h1, h2, h3, li {
     color: #16A1E2;
     font-family: 'Courier New', Courier, monospace;
+}
+
+.header {
     text-align: center;
 }
 
@@ -11,6 +14,17 @@ h2 {
 
 li {
     list-style-type: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-div {
+    columns: 2;
+    border: 1px solid black;
 }
 
 a, p, h4 {
