@@ -4,6 +4,11 @@ h1, h2, h3, li {
     text-align: center;
 }
 
+h2 {
+    text-decoration: underline;
+    padding-top: 40px;
+}
+
 li {
     list-style-type: none;
 }
